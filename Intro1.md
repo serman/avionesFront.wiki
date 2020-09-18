@@ -20,7 +20,7 @@ This tool will save you a lot of time and effort syncing data and metadata betwe
 
 ~~Currently  *MetaData Sync*  is a **"push-only" tool**, this means that the instance that you configure will send data to remote instance, not retrieving data.~~ 
 
-An instance running MD Sync can send data towards other instances (push) or retrieve data from other instances (pull). In this document we assume that we are configuring a the local instance to push data toward other instances. 
+_> An instance running MD Sync can send data towards other instances (push) or retrieve data from other instances (pull). In this document we assume that we are configuring a the local instance to push data toward other instances. _
 
 Through this guide you will learn how to install and use it in your processes. 
 
