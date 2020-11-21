@@ -1,5 +1,5 @@
-| [Castellano](wiki/Home-es-ES) |
-| [English](wiki/Home) |
+ [Castellano](wiki/Home-es-ES)  [English](wiki/Home) 
+
 
 ![mdsynclogo](mdsynclogo.png)
 
